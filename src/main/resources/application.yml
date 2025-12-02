@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: smartmeal-backend
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/smartmeal
+      auto-index-creation: true
+
+  jpa:
+    show-sql: false
+
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
+gemini:
+  api:
+    key: ${GEMINI_API_KEY:your-api-key-here}
+    model: gemini-2.5-flash
+
+logging:
+  level:
+    root: INFO
+    com.smartmeal: DEBUG
